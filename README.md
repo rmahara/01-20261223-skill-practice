@@ -69,4 +69,4 @@ Claude Code で `01-20261223-skill-practice` を開き、新しいセッショ�
 
 最後に、質問と気づきを一文で Teams に残します。練習用のファイルはそのままで終了です。
 
-次は 13:33 から [02 ｜ カレーを救え！](https://github.com/rmahara/20261223-harness-cooking) です。
+次は 13:33 から [02 ｜ カレーを救え！](https://github.com/rmahara/02-20261223-harness-cooking) です。
